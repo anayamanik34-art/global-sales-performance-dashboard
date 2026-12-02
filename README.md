@@ -46,3 +46,7 @@ Tableau · calculated fields · CSV · interactive dashboard design.
 ## Business value
 
 Comparing sales, profit, and margin together can help analysts identify where revenue growth is accompanied by healthy returns and where product or market review may be needed.
+
+## Requirements
+
+Tableau Desktop or Tableau Public is required to build and view the dashboard locally. Follow the build steps above with the supplied fictional CSV file.
