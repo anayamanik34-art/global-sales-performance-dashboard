@@ -34,3 +34,15 @@ Provide coordinated filters for OrderDate, Market, Category, and Segment. Add da
 ## Limitations
 
 The dataset is synthetic and small, so the map and rankings are for demonstration only. This repository includes Tableau-ready data and build instructions, not a packaged `.twb` workbook.
+
+## Screenshots
+
+No Tableau workbook or rendered dashboard screenshot is included. The repository provides Tableau-ready sample data, calculated fields, and a dashboard build guide.
+
+## Tech stack
+
+Tableau · calculated fields · CSV · interactive dashboard design.
+
+## Business value
+
+Comparing sales, profit, and margin together can help analysts identify where revenue growth is accompanied by healthy returns and where product or market review may be needed.
